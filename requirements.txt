@@ -1,0 +1,23 @@
+# Envisioning Play — macOS (Apple Silicon) dependencies
+
+# Vision / imaging
+numpy>=1.23,<2.2
+opencv-python>=4.8
+
+# Ultralytics YOLO — loads best.pt directly. Pulls in torch + torchvision.
+ultralytics>=8.1
+
+# BLE wristband helper (used by ble_test.py). bleak uses CoreBluetooth on macOS.
+bleak>=0.22
+
+# USB-serial bridge to the Arduino Nano running the perimeter tactile grid.
+pyserial>=3.5
+
+# Spoken-line audio: OpenAI TTS for offline clip generation, pygame for
+# in-game playback.
+openai>=1.30
+pygame>=2.5
+
+# Tests
+pytest>=7.0
+pytest-cov>=4.0

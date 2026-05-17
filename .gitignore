@@ -1,0 +1,28 @@
+*.mp4
+merged_dataset/
+validation_set/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS junk
+.DS_Store
+
+# Model weights (host these as GitHub Release assets instead)
+*.pt
+*.tflite
+
+*.pdf
+*.png
+
+# Generated TTS audio (regeneratable from generate_tts.py)
+tts_audio/
+
+# Validation set images (optional — keep labels, skip images if large)
+# validation_set/val_image/
+
+# Secrets
+.env
+*.key
+OPENAI_API_KEY
