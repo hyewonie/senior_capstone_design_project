@@ -1,5 +1,7 @@
 # Toward Accessible Board Game Interaction: A Computer Vision–Based Multisensory Feedback System
 
+A detailed final project report that includes problem background, system design approaches, interface guide, test plans, BoM, etc. can be found here: https://drive.google.com/file/d/1uQYUSWM5ztPyJVvpBT6XWYbF9FtelS9S/view?usp=sharing.
+
 A multimodal accessibility prototype that lets a player with visual impairment play a standard, unmodified game of **Sorry!™** independently alongside their sighted peers, using only off-the-shelf hardware.
 
 Senior Design Capstone Project (EN.520.498/499), Spring 2026
