@@ -104,7 +104,7 @@ SORRY_YOLO_DEVICE=mps python main.py         # force Apple Silicon GPU
 Excluded from the repository (see `.gitignore`):
 
 - Trained model checkpoints (`best.pt`, `*.tflite`)
-- Generated TTS audio (`tts_audio/`) — can be regenerated via `generate_tts.py`
+- Generated TTS audio (`tts_audio/`) can be regenerated via `generate_tts.py`
 - Training and validation image sets (`merged_dataset/`, `validation_set/`) — available from the authors on request
 
 ---
@@ -119,12 +119,10 @@ Excluded from the repository (see `.gitignore`):
 
 ---
 
-## What doesn't work
+## What didn't work (at Design Day Demo)
 
-- **Tactile pin grid — half fabricated.** The circuit schematic is finalized, the Arduino firmware is validated on a single 8-solenoid bank, and the housing CAD is complete. **Only half of the 60-cell perimeter solenoid array has been hand-soldered**, so the tactile grid was not part of the Design Day live demonstration.
-- **BLE haptic wristband — failed at the demo.** The wristband worked during integration testing in the days before Design Day but did not function during the live demonstration itself. Suspected cause is BLE pairing issue in a large gym, although this is a suspicion only.
-- **Raspberry Pi deployment — regressed.** The INT8 QAT-quantized model deployed and benchmarked at approximately 89 ms/frame on the Pi 5 in isolation, but integration with the full game-logic process introduced an accuracy regression (false detections off the board, missing pawns in clear view) that we were unable to root-cause within the integration window. The Design Day demo therefore ran on a Mac with the full-precision PyTorch checkpoint. Most likely root cause is CPU contention between the inference thread and the FSM/audio threads.
-- **Full Sorry! ruleset.** The following standard Sorry! mechanics are **not** implemented in the current rules engine:
+- **Raspberry Pi deployment.** The INT8 QAT-quantized model deployed and benchmarked at approximately 89 ms/frame on the Pi 5 in isolation, but integration with the full game-logic process introduced an accuracy regression (false detections off the board, missing pawns in clear view) that we were unable to root-cause within the integration window. The Design Day demo therefore ran on a Mac with the full-precision PyTorch checkpoint. Most likely root cause is CPU contention between the inference thread and the FSM/audio threads.
+- **Full Sorry! ruleset.** The following standard Sorry! mechanics are not implemented in the current rules engine:
   - 4-card backward movement (currently treated as advance 4)
   - 7-card split between two pawns
   - 10-card forward-or-backward choice
